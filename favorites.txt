@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 beer
 meat
+=======
+kasdolakflodskfskfoewrisdkflskfdlvjnzkljgs;gasjf
+>>>>>>> movies
